@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TV Power Consumption Insights</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+</head>
+<body>
+    <header>
+        <h1>TV Power Consumption Insights</h1>
+        <p class="subtitle">Exploring Energy Consumption in Modern TVs</p>
+    </header>
+
+    <main class="dashboard">
+        <section class="intro">
+            <p>This dashboard provides insights into energy usage across various TV brands and technologies. It explores how screen size and energy ratings impact power consumption, and tracks electricity pricing trends in Australia.</p>
+        </section>
+
+        <div class="chart-container">
+            <div class="chart-box">
+                <h2>Energy Consumption vs Star Rating</h2>
+                <p class="chart-description">Scatter plot visualizing the correlation between energy efficiency and annual power consumption for different TV brands and types</p>
+                <div id="scatter-plot"></div>
+            </div>
+
+            <div class="chart-box">
+                <h2>Australian Electricity Spot Prices (1998-2024)</h2>
+                <p class="chart-description">Historical data showing trends in electricity spot prices across Australian states</p>
+                <div id="line-chart"></div>
+            </div>
+        </div>
+
+        <div class="chart-container">
+            <div class="chart-box">
+                <h2>Energy Consumption for 55-inch TVs</h2>
+                <p class="chart-description">Mean energy consumption comparison for 55-inch TVs across different screen technologies</p>
+                <div id="bar-chart"></div>
+            </div>
+
+            <div class="chart-box">
+                <h2>Screen Technology Distribution</h2>
+                <p class="chart-description">Proportions of various screen technologies in the TV dataset</p>
+                <div id="pie-chart"></div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>COS30045 Data Visualisation - Tutorial 5</p>
+    </footer>
+
+    <script src="scatter.js"></script>
+    <script src="line.js"></script>
+    <script src="bar.js"></script>
+    <script src="pie.js"></script>
+</body>
+</html>
